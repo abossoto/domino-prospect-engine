@@ -1,6 +1,9 @@
 # Domino Brain — Changelog
 > Una riga per release, la più recente in alto. Lo scrive il Brain Owner. La release corrente è anche nella prima riga del CLAUDE.md.
 
+## 2026-11-30
+- Health check: generale + 14 clienti; 178 punti aperti (generale 36, clienti 142); 2 segnalazioni aperte (S.7 da chiudere). Rapporti in `_health_check/` e `_health_check/clienti/` (primi rapporti Frascold, Rollon, La Biennale di Venezia); vTiger non raggiungibile. Mail partite con Apple Mail.
+
 ## 2026-11-27
 - Nuovo progetto: IVECO · Progetto ANS (Loop Owner Fabrizio Porro; Emiliano Cianci, 27/11/2026, creato a posteriori a lavoro in corso): `Clienti/IVECO/2026_Progetto ANS/` con scheda, CLAUDE.md ed estratti delle offerte 52_26 e 53_26 (POT14423, POT14424, ordine PO1677094). Aggiornati il CLAUDE.md di IVECO e `00_brain/02_sistemi_e_link.md`. Release non cambiata.
 - Case Stellantis Parts & Services EE (Gianluca Pelissetti con domino-case-history, 27/11/2026, per la presentazione di Andrea Bosso a un prospect; inserito con l'ok di Gianluca Pelissetti, approvazione del case ad Andrea Bosso): nuova scheda `case_stellantis_parts_services.md` (manualistica, presentazioni interne, produzione materiali; frase della referente operativa sugli uffici di Rivalta, uso riservato; risultati misurati DATI NON TROVATI), voce breve in `04_domino_case_history.md` (Automotive), 32 visual in `assets_case_history/automotive/` e righe in `INDICE_immagini.md` (v1.11). Nessuna riga in `case_history_per_metodo.md`: non è un percorso Sprint!. Citabilità: uso riservato fino a decisione di Andrea Bosso. Release non cambiata.
