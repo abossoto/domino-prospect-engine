@@ -2,6 +2,7 @@
 > Una riga per release, la più recente in alto. Lo scrive il Brain Owner. La release corrente è anche nella prima riga del CLAUDE.md.
 
 ## 2026-11-30
+- Nuovo progetto: Domino · Prototipatore AI (nome in codice; Loop Owner Emiliano Cianci; riservato a Brain Owner e team; Emiliano Cianci, 30/11/2026, creato a progetto avviato): `Progetti Domino/Prototipatore AI/` con scheda e CLAUDE.md; riga in CLAUDE.md §5. Release non cambiata.
 - Health check: generale + 14 clienti; 178 punti aperti (generale 36, clienti 142); 2 segnalazioni aperte (S.7 da chiudere). Rapporti in `_health_check/` e `_health_check/clienti/` (primi rapporti Frascold, Rollon, La Biennale di Venezia); vTiger non raggiungibile. Mail partite con Apple Mail.
 
 ## 2026-11-27
