@@ -1,6 +1,9 @@
 # Domino Brain — Changelog
 > Una riga per release, la più recente in alto. Lo scrive il Brain Owner. La release corrente è anche nella prima riga del CLAUDE.md. Voci più vecchie di 30 giorni: `_changelog/` (un file per trimestre).
 
+## 2026-12-02
+- Nuovo progetto: CNH Industrial · 2027 Coordination Case IH (Case IH; Loop Owner Giulia Palazzo, da confermare; Andrea Bosso, 2/12/2026, dal kick-off con CNH): `Clienti/CNH Industrial/2027_Coordination Case IH/` con scheda, CLAUDE.md, transcript integrale del 2/12/2026 e 18 screenshot della presentazione di CNH. Ordine e offerta ancora da fare (preventivo sul listino esistente). Aggiornati `00_brain/03_prodotti.md` (nuova sezione «2027» con novità di prodotto, campagne e date proposte da CNH), `00_brain/00_cliente.md` (sezione «Dal 2027»: Domino diventa Lead Creative & Digital di Case IH EMEA), `00_brain/01_referenti.md` (Guido, Elisa di CNH, Jakub Nitran), il CLAUDE.md del cliente e la riga CNH nel §6 del CLAUDE.md principale. Release non cambiata.
+
 ## 2026-11-30
 - Nuovo progetto: Domino · Prototipatore AI (nome in codice; Loop Owner Emiliano Cianci; riservato a Brain Owner e team; Emiliano Cianci, 30/11/2026, creato a progetto avviato): `Progetti Domino/Prototipatore AI/` con scheda e CLAUDE.md; riga in CLAUDE.md §5. Release non cambiata.
 - Prototipatore AI, scheda completata dal racconto di Emiliano Cianci (30/11/2026): tesi, origine IVECO, quattro punti di controllo, brain di progetto, orchestratore e log, criticatori (UX/UI = IVECO UX Reviewer; codice, legato alla Libreria REACT DS Multibrand), derivazione del design system, touch point senza CMS, visione nel brain del cliente; ruoli del team. Release non cambiata.
