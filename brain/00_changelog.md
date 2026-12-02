@@ -3,6 +3,7 @@
 
 ## 2026-12-02
 - Nuovo progetto: CNH Industrial · 2027 Coordination Case IH (Case IH; Loop Owner Giulia Palazzo; Andrea Bosso, 2/12/2026, dal kick-off con CNH): `Clienti/CNH Industrial/2027_Coordination Case IH/` con scheda, CLAUDE.md, transcript integrale del 2/12/2026 e 18 screenshot della presentazione di CNH. Ordine non ancora arrivato (preventivo sul listino esistente). Aggiornati `00_brain/03_prodotti.md` (nuova sezione «2027» con novità di prodotto, campagne e date proposte da CNH), `00_brain/00_cliente.md` (sezione «Dal 2027»: Domino diventa Lead Creative & Digital di Case IH EMEA), `00_brain/01_referenti.md` (Guido, Elisa di CNH, Jakub Nitran), il CLAUDE.md del cliente e la riga CNH nel §6 del CLAUDE.md principale. Release non cambiata.
+- CNH Industrial, Brain cliente (Andrea Bosso, 2/12/2026): Anthony Jasinski è il referente strategico di Case IH, confermato dopo il brief del 2/12 (aggiornati CLAUDE.md, `00_cliente.md`, `01_referenti.md`); uniti con gli originali i contributi di Giulia Palazzo del 12/11/2026 (`00_cliente`, `01_referenti`, `02_sistemi_e_link`, scheda della proposta CNH Capital SEO/GEO e CLAUDE.md del cliente), eliminate le copie di conflitto OneDrive.
 
 ## 2026-11-30
 - Nuovo progetto: Domino · Prototipatore AI (nome in codice; Loop Owner Emiliano Cianci; riservato a Brain Owner e team; Emiliano Cianci, 30/11/2026, creato a progetto avviato): `Progetti Domino/Prototipatore AI/` con scheda e CLAUDE.md; riga in CLAUDE.md §5. Release non cambiata.
